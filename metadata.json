@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Kid — Sfida Flipper Arcade",
+  "description": "Flipper arcade Neon Retro di Mobile Kid con fisica reattiva, buca Jackpot, processore elettromeccanico MK-84, effetti sonori synth e comandi vocali Navigator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
